@@ -2,9 +2,9 @@
 
 Official binary release repository for the **RLengine 8.0 Demo Alpha** (New Year Preview).
 
-> **Scheduled Release:** December 31, 2026 at **00:00 PST (Los Angeles) / 08:00 UTC**  
-> **Package:** `RLengine-8.0-Demo-Alpha-Windows-x64.zip` (`12.87 MB`)  
-> **SHA-256:** `c5837c32156e54f03732c7304fa296644148df02cbd579d541d4ec33f2f933cf`
+> **Released:** December 31, 2026 at **00:00 PST (Los Angeles) / 08:00 UTC**  
+> **Package:** `RLengine-8.0-Demo-Alpha-Windows-x64.zip` (`13.08 MB`, standalone `/MT` — no VC++ Redistributable required)  
+> **SHA-256:** `b58b97580153c982cf493ad29ea1d822f2df26705cca39422aee139bee8ecde0`
 
 ## What's Included
 - **Triple RHI:** DirectX 12 (default), DirectX 11 (`--dx11`), and Vulkan 1.3 (`--vulkan --smoke-test`)
@@ -30,8 +30,8 @@ Reserved for the full **RLengine 8.0** release:
    - `RLengine8.exe --vulkan --smoke-test` — Vulkan 1.3 smoke test
 
 ## Requirements
-- Windows 10/11 (64-bit)
-- DirectX 12 or DirectX 11 capable GPU
+- Windows 10/11 (64-bit) — no separate Visual C++ Redistributable required
+- DirectX 12 or DirectX 11 capable GPU (`vulkan-1.dll` is delay-loaded and only needed for `--vulkan`)
 
 ## Links
 - Website: [idkhowtoname23.github.io](https://idkhowtoname23.github.io/)
