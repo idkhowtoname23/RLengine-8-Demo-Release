@@ -22,7 +22,7 @@ Reserved for the full **RLengine 8.0** release:
 - 10k AI Boids & 100k/1M GPU stress benchmark presets
 
 ## How to Run
-1. Download `RLengine-8.0-Demo-Alpha-Windows-x64.zip` from the **[Releases](https://github.com/idkhowtoname23/RLengine-8-Demo-Release/releases)** page once published.
+1. Download `RLengine-8.0-Demo-Alpha-Windows-x64.zip` from the **[Releases](https://github.com/idkhowtoname23/RLengine-8-Demo-Release/releases)** page.
 2. Extract the archive to any folder.
 3. Run:
    - `RLengine8.exe` — DirectX 12 editor
